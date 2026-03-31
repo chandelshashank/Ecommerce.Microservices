@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Ecommerce.ApiGateway/Ecommerce.ApiGateway.csproj" />
+  <Project Path="Ecommerce.Microservices/Ecommerce.Microservices.csproj" />
+  <Project Path="Ecommerce.Services.Inventory/Ecommerce.Services.Inventory.csproj" />
+  <Project Path="Ecommerce.Services.Order/Ecommerce.Services.Order.csproj" />
+  <Project Path="Ecommerce.Services.Payment/Ecommerce.Services.Payment.csproj" />
+  <Project Path="Ecommerce.Services.Product/Ecommerce.Services.Product.csproj" />
+  <Project Path="Ecommerce.Shared/Ecommerce.Shared.csproj" />
+</Solution>

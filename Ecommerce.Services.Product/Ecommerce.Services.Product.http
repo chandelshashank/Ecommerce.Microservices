@@ -1,0 +1,6 @@
+@Ecommerce.Services.Product_HostAddress = http://localhost:5133
+
+GET {{Ecommerce.Services.Product_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
